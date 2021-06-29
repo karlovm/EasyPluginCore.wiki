@@ -1,7 +1,9 @@
 Welcome to the EasyPluginCore wiki!
 
-# GUI
+`EasyPluginCore.getAPIVersion()` returns a string of current API verison.
 
+# GUI
+`0.1+`
 You can create GUITables with Slots and SlotRunnables
 
 Example: 
@@ -43,20 +45,20 @@ Example:
         }
 
 # JSON
-
+`0.1+`
 EPC has compiled-in JSON library. There is no need to import it via external libraries. (org.json)
 
 # Items
-
+`0.1+`
 `Items.createNamedItem(final ItemStack item, final String name, final String... lore)` returns named ItemStack with lore
 
 # Config
-
+`0.1+`
 `ConfigFile` object helps to get prefixed and colored strings and much more.
 
 
 # Data
-
+`0.1+`
 `DataManager` helps load string from file and save any string to different pathes
 
 
