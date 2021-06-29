@@ -55,4 +55,8 @@ EPC has compiled-in JSON library. There is no need to import it via external lib
 `ConfigFile` object helps to get prefixed and colored strings and much more.
 
 
+# Data
+
+`DataManager` helps load string from file and save any string to different pathes
+
 
