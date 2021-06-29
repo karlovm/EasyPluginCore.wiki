@@ -42,3 +42,17 @@ Example:
             e.printStackTrace();
         }
 
+# JSON
+
+EPC has compiled-in JSON library. There is no need to import it via external libraries. (org.json)
+
+# Items
+
+`Items.createNamedItem(final ItemStack item, final String name, final String... lore)` returns named ItemStack with lore
+
+# Config
+
+`ConfigFile` object helps to get prefixed and colored strings and much more.
+
+
+
