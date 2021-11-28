@@ -39,7 +39,7 @@ Example:
         matrix.put(15, slot2);
 
         try {
-            GUITable guiTable = new GUITable("Test GUITable", 5, matrix);
+            GUITable guiTable = new GUITable("Test GUITable", 5, matrix, false);
             guiTable.open(sender);
         }
         catch (Exception e)
