@@ -6,6 +6,9 @@ Welcome to the EasyPluginCore wiki!
 `0.1+`
 You can create GUITables with Slots and SlotRunnables
 
+`0.4+`
+Added "closable" flag, witch don't allow to close GUITable by pressing escape button
+
 Example: 
 
         HashMap<Integer, Slot> matrix = new HashMap<>();
